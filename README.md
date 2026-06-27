@@ -1,1 +1,72 @@
 # LEARNING-MANAGEMENT-SYSTEM
+
+
+
+
+
+
+# AUTH 
+
+REGISTER
+<img width="1903" height="911" alt="Screenshot 2026-06-27 184404" src="https://github.com/user-attachments/assets/ff2c05da-6766-40e4-abf9-34612637fc51" />
+
+EMAIL CLICK VERIVICATION
+<img width="653" height="270" alt="Screenshot 2026-06-27 184513" src="https://github.com/user-attachments/assets/144a34ba-62e5-49db-8ec6-7b9273c2ce05" />
+
+LOGIN
+<img width="1896" height="911" alt="Screenshot 2026-06-27 184702" src="https://github.com/user-attachments/assets/05bdaad8-0ea7-4aa3-aa34-d8a3c2f83149" />
+
+
+# STUDENT
+DASHBOARD
+<img width="1894" height="912" alt="Screenshot 2026-06-27 185304" src="https://github.com/user-attachments/assets/3e6c7de9-cedd-4950-8e72-5e5c0e475c95" />
+
+PROFILE
+<img width="1890" height="906" alt="Screenshot 2026-06-27 185225" src="https://github.com/user-attachments/assets/5b648253-9cc8-4a59-ba69-4db9926dfc7e" />
+
+COURSE CREATION
+<img width="1897" height="915" alt="Screenshot 2026-06-27 185527" src="https://github.com/user-attachments/assets/3fbc8642-c1aa-46f4-a00e-e7fad4cdaa91" />
+
+ALL COURSE AND SEARCH COURSE 
+<img width="1882" height="908" alt="Screenshot 2026-06-27 185620" src="https://github.com/user-attachments/assets/62ec3202-d008-4c52-8f50-6c4073ecf222" />
+
+ADD OF LESSON IN COURSE 
+<img width="911" height="882" alt="Screenshot 2026-06-27 190633" src="https://github.com/user-attachments/assets/8051cad3-051a-456a-9733-5d336d555530" />
+
+ENROLLLED STUDENTS 
+
+
+
+
+
+# STUDENT
+PROFILE CREATION
+<img width="1892" height="915" alt="Screenshot 2026-06-27 215538" src="https://github.com/user-attachments/assets/d75e6b0e-5605-4f55-ae01-c6f52e7757c3" />
+PROFFILE PAGE 
+<img width="1904" height="905" alt="Screenshot 2026-06-27 215808" src="https://github.com/user-attachments/assets/ad0a4967-da42-424b-8858-19b30c4c2e86" />
+DASHBOARD
+<img width="1894" height="907" alt="Screenshot 2026-06-27 215553" src="https://github.com/user-attachments/assets/06cf6cf7-7dae-4416-97e1-e9331671560d" />
+ALL COURSES
+<img width="1899" height="927" alt="Screenshot 2026-06-27 215629" src="https://github.com/user-attachments/assets/d94630a7-7959-47a0-ab31-69c35fc5da64" />
+
+ENROLL IN COURSE 
+<img width="1889" height="915" alt="Screenshot 2026-06-27 215643" src="https://github.com/user-attachments/assets/eca08ba3-a123-482d-a382-83c830017123" />
+
+STUDENT ENROLLED COURSES
+<img width="1899" height="909" alt="Screenshot 2026-06-27 215713" src="https://github.com/user-attachments/assets/18a5f95f-2fd9-44bf-b831-a0513d09827d" />
+SEARCH COURSE 
+<img width="1893" height="908" alt="Screenshot 2026-06-27 220631" src="https://github.com/user-attachments/assets/6014f696-8e76-4682-937a-929da8e2ab45" />
+
+NOW UI RESPONSIVE 
+MOBILE VIEW
+<img width="379" height="789" alt="Screenshot 2026-06-27 222249" src="https://github.com/user-attachments/assets/c7cb9e58-da53-4570-871f-81c2f10ee3c0" />
+<img width="377" height="780" alt="Screenshot 2026-06-27 222212" src="https://github.com/user-attachments/assets/7a6a31cc-a512-4d9e-b721-aff85406e8b2" />
+<img width="381" height="791" alt="Screenshot 2026-06-27 222202" src="https://github.com/user-attachments/assets/762b3048-c6a7-406e-a650-278125bbd64b" />
+
+
+
+
+
+
+
+
