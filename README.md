@@ -59,10 +59,12 @@ SEARCH COURSE
 
 NOW UI RESPONSIVE 
 MOBILE VIEW
-<img width="379" height="789" alt="Screenshot 2026-06-27 222249" src="https://github.com/user-attachments/assets/c7cb9e58-da53-4570-871f-81c2f10ee3c0" />
-<img width="377" height="780" alt="Screenshot 2026-06-27 222212" src="https://github.com/user-attachments/assets/7a6a31cc-a512-4d9e-b721-aff85406e8b2" />
-<img width="381" height="791" alt="Screenshot 2026-06-27 222202" src="https://github.com/user-attachments/assets/762b3048-c6a7-406e-a650-278125bbd64b" />
+navabar 
+<img width="377" height="780" alt="Screenshot 2026-06-27 222212" src="https://github.com/user-attachments/assets/665f923a-083e-4a09-9e76-80030405f74a" />
+overall resposive 
+<img width="379" height="789" alt="Screenshot 2026-06-27 222249" src="https://github.com/user-attachments/assets/227f97b4-c44c-49d6-ba3d-a1a7816f6f56" />
 
+<img width="381" height="791" alt="Screenshot 2026-06-27 222202" src="https://github.com/user-attachments/assets/c5e7702d-7e90-471a-a3b5-41ece9893295" />
 
 
 
