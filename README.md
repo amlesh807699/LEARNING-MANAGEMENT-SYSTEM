@@ -141,13 +141,7 @@ npm run dev
 
 
 
----
 
-# 📊 Progress Logic
-
-```text
-Progress = (Completed Lessons / Total Lessons) * 100
-```
 
 * Auto updates on lesson completion
 * Marks course as COMPLETED at 100%
@@ -161,7 +155,6 @@ Progress = (Completed Lessons / Total Lessons) * 100
 
   * STUDENT
   * TEACHER
-  * ADMIN
 
 ---
 
