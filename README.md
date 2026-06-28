@@ -1,12 +1,10 @@
 # LEARNING-MANAGEMENT-SYSTEM
-# 📚 AI Learning Management System (LMS)
 
-A full-stack **Learning Management System** with AI-powered tutor, built using:
+A full-stack **Learning Management System** built using:
 
 * ⚛️ Frontend: Next.js + Tailwind/JS
 * ☕ Backend: Spring Boot
 * 🛢 Database: MySQL
-* 🤖 AI: Custom AI chat integration
 
 ---
 
@@ -20,31 +18,14 @@ A full-stack **Learning Management System** with AI-powered tutor, built using:
 * Enroll in Courses
 * Track Progress 📊
 * View Lessons
-* AI Tutor Chat 🤖
 
 ## 👨‍🏫 Teacher
 
 * Create Profile
 * Create & Manage Courses
 * View Enrolled Students
-* Track Student Progress
-
-## 🛠 Admin
-
-* View All Users
-* Manage Students & Teachers
-* View Courses
-
----
-
-# 🧠 AI Feature
-
-* Ask questions about:
-
-  * Courses
-  * Lessons
-  * Concepts (e.g. REST API)
-* Smart responses using AI service
+* Track Student Progres
+* 
 
 ---
 
@@ -158,12 +139,7 @@ npm run dev
 * `GET /teacher/course`
 * `GET /teacher/course/{id}/enrollments`
 
-## Admin
 
-* `GET /admin/get/user`
-* `GET /admin/get/teacher`
-* `GET /admin/get/students`
-* `GET /admin/get/course`
 
 ---
 
