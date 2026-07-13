@@ -52,7 +52,7 @@ public class JwtFilter extends OncePerRequestFilter {
 
         if (token != null && jwtUtils.validateToken(token)) {
 
-            // ONLY ACCESS TOKEN ALLOWED
+           
             if (!"access".equals(jwtUtils.extractType(token))) {
                 filterChain.doFilter(request, response);
                 return;
