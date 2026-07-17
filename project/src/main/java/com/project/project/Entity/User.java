@@ -32,12 +32,7 @@ public class User {
     @Size(min = 8, message = "Password must be at least 8 characters long")
     private String password;
 
-    @NotNull
-    @Enumerated(EnumType.STRING)
-    private Role role ;
-    @Digits(integer = 6, fraction = 0, message = "OTP must be 6 digits")
-    private Integer otp;
-
+   
     @NotNull
     private Boolean verified = false;
 
